@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "compsniper",
+  "displayName": "CompSniper Resale Intelligence",
+  "version": "1.0.0",
+  "description": "Price products, compare resale markets, evaluate sourcing decisions, value lots, and export deep eBay sold-comps research with CompSniper.",
+  "author": {
+    "name": "CompSniper",
+    "email": "support@compsniper.com",
+    "url": "https://compsniper.com"
+  },
+  "homepage": "https://compsniper.com/docs#mcp",
+  "repository": "https://github.com/hidrey/compsniper-claude-plugin",
+  "license": "MIT",
+  "keywords": [
+    "ebay",
+    "sold-comps",
+    "resale",
+    "pricing",
+    "flipping",
+    "market-research"
+  ]
+}
+

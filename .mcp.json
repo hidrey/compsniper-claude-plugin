@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "compsniper": {
+      "type": "http",
+      "url": "https://mcp.compsniper.com/mcp"
+    }
+  }
+}
+
